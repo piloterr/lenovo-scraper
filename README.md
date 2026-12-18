@@ -8,15 +8,15 @@
 
 The **Piloterr Lenovo Scraper API** lets you extract public data from Lenovo as **clean, structured JSON** — no proxies, headless browsers or HTML parsing to maintain. Endpoints available in production:
 
-- **Lenovo Product API** — Extract a Lenovo product page by URL: id, name, price, currency, availability, images, and description (browser rendering, 200 credits).
-- **Lenovo Search API** — Search Lenovo products by keyword or listing URL.
+- **Lenovo Product API** — Lenovo product API: extract a lenovo.com product page by URL, with product ID, name, price, currency, availability, images and description.
+- **Lenovo Search API** — Search Lenovo products by keyword with an optional locale, or by listing URL.
 
 Use it for price monitoring, assortment tracking, competitor analysis, product research or catalog enrichment.
 
 | Endpoint | Path | Credits | What you get |
 |---|---|---|---|
-| [Lenovo Product API](#lenovo-product-api) | `/v2/lenovo/product` | 200 | Extract a Lenovo product page by URL |
-| [Lenovo Search API](#lenovo-search-api) | `/v2/lenovo/search` | 200 | Search Lenovo products by keyword or listing URL. Returns product id, price, currency, series, and availability via browser rendering (200 credits). |
+| [Lenovo Product API](#lenovo-product-api) | `/v2/lenovo/product` | 200 | Lenovo product API |
+| [Lenovo Search API](#lenovo-search-api) | `/v2/lenovo/search` | 200 | Search Lenovo products by keyword with an optional locale, or by listing URL. Returns product ID, price, currency, series and availability. |
 
 ## Table of contents
 
@@ -47,7 +47,7 @@ pip install requests        # Python
 
 ## Lenovo Product API
 
-Extract a Lenovo product page by URL: id, name, price, currency, availability, images, and description (browser rendering, 200 credits).
+Lenovo product API: extract a lenovo.com product page by URL, with product ID, name, price, currency, availability, images and description.
 
 `GET | POST https://api.piloterr.com/v2/lenovo/product` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
@@ -176,7 +176,7 @@ Example response from the API reference, abridged — real values depend on the 
 
 ## Lenovo Search API
 
-Search Lenovo products by keyword or listing URL. Returns product id, price, currency, series, and availability via browser rendering (200 credits).
+Search Lenovo products by keyword with an optional locale, or by listing URL. Returns product ID, price, currency, series and availability.
 
 `GET | POST https://api.piloterr.com/v2/lenovo/search` · **200 credits per request** · [Full reference](https://app.piloterr.com/openapi)
 
